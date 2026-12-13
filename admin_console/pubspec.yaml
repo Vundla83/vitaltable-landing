@@ -1,0 +1,45 @@
+name: vt_admin
+description: The VitalTable admin console. A private Flutter web app.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  clock: ^1.1.2
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.6.1
+  flutter_web_plugins:
+    sdk: flutter
+  go_router: ^17.5.0
+  http: ^1.6.0
+  qr_flutter: ^4.1.0
+  supabase_flutter: ^2.18.3
+  vt_design:
+    path: ../packages/vt_design
+  web: ^1.1.1
+
+dev_dependencies:
+  fake_async: ^1.3.3
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  # The Bricolage Grotesque and Figtree fonts are bundled by the vt_design
+  # package (packages/vt_design/pubspec.yaml).
+  #
+  # Flutter web downloads Roboto from fonts.gstatic.com at start-up unless
+  # the app ships a family with that name. The console must not call third
+  # parties (see "Content security policy" in README.md), so Figtree is
+  # registered under the name here as well. Nothing in the console asks for
+  # Roboto; this only stops the download.
+  fonts:
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Figtree.ttf

@@ -1,0 +1,34 @@
+name: vt_design
+description: The VitalTable design system. Tokens, theme, icons, shared components and the two brand fonts.
+
+publish_to: 'none'
+
+version: 0.1.0
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  # Fonts declared here are bundled into every app that depends on this
+  # package, under the family prefix `packages/vt_design/`. VtText and
+  # buildVtTheme add that prefix (TextStyle.package), so call sites keep
+  # using the plain family names. The OFL licence texts sit next to the
+  # font files in assets/fonts/.
+  fonts:
+    - family: Bricolage Grotesque
+      fonts:
+        - asset: assets/fonts/BricolageGrotesque.ttf
+    - family: Figtree
+      fonts:
+        - asset: assets/fonts/Figtree.ttf
