@@ -28,3 +28,7 @@ service-account*.json
 .claude/
 .remember/
 .DS_Store
+
+# Flutter SDK fetched by the Vercel build
+.flutter-sdk/
+.vercel/
